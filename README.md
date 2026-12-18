@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://husainsabir.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFD23F?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/husainsabir/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://wellfound.com/u/husainsabir53"><img src="https://img.shields.io/badge/Wellfound-000000?style=for-the-badge&logo=wellfound&logoColor=white" alt="Wellfound" /></a>
 </p>
