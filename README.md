@@ -29,7 +29,7 @@ I build AI products that take real work off people's plates: agents, workflow au
 - ⚽ **[Football Soul](https://football-soul.vercel.app)**: new football fans chat with an AI mate and get their football soul, plus a player, a legend, a team and a style to follow. Next.js and Groq ([code](https://github.com/HusainZSabir53/football-soul))
 - 🛣️ **[Country Roads](https://github.com/HusainZSabir53/country-roads)**: works out the best time to leave for a long drive in India, and the toll against time trade-off, from Google Routes data. Early stage
 - 🎬 **[dashboard-walkthrough](https://github.com/HusainZSabir53/dashboard-walkthrough)**: a Claude Code skill that records a narrated 1080p walkthrough video of a running web dashboard
-- 📖 **[My portfolio](https://husainsabir.vercel.app)**: all of the above, told as a comic book
+- 📖 **[My portfolio](https://husainsabir.vercel.app)**: my work and side projects, told as a comic book
 
 ### 🛠️ Tech I use
 
